@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rock City Church Dearborn</title>
+  <meta name="description" content="Rock City Church Dearborn — a Spirit-filled church relaunching at St. James UCC. Join us Sundays at 10AM. 4920 Greenfield, Dearborn, MI." />
+
+  <style>
+    :root{
+      --bg:#0b0f1a;
+      --card:#121a2a;
+      --text:#f5f7ff;
+      --muted:#b7c0d6;
+      --accent:#ffd166;
+      --accent2:#57c7ff;
+      --line:rgba(255,255,255,.12);
+      --shadow: 0 18px 50px rgba(0,0,0,.45);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: radial-gradient(1200px 700px at 20% 0%, rgba(87,199,255,.25), transparent 60%),
+                  radial-gradient(900px 600px at 90% 10%, rgba(255,209,102,.22), transparent 55%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.5;
+    }
+    a{color:inherit}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    .nav{
+      position:sticky; top:0; z-index:10;
+      backdrop-filter:saturate(140%) blur(10px);
+      background:rgba(11,15,26,.55);
+      border-bottom:1px solid var(--line);
+    }
+    .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1100px;margin:0 auto;padding:14px 24px}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+    .logo{
+      width:40px;height:40px;border-radius:12px;
+      background: linear-gradient(135deg, var(--accent2), var(--accent));
+      box-shadow: var(--shadow);
+    }
+    .brand strong{letter-spacing:.6px}
+    .links{display:flex;gap:14px;flex-wrap:wrap}
+    .links a{opacity:.9;text-decoration:none;font-size:14px}
+    .links a:hover{opacity:1;text-decoration:underline}
+    .hero{padding:56px 0 24px}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:20px;align-items:stretch}
+    .headline{
+      font-size: clamp(34px, 4.2vw, 54px);
+      line-height:1.06;margin:0 0 12px;
+    }
+    .sub{color:var(--muted);max-width:60ch;margin:0 0 22px;font-size:16px}
+    .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;
+      padding:12px 16px;border-radius:14px;border:1px solid var(--line);
+      text-decoration:none;font-weight:700;letter-spacing:.2px;
+      background:rgba(255,255,255,.06);
+    }
+    .btn.primary{
+      border:none;
+      background: linear-gradient(135deg, var(--accent2), var(--accent));
+      color:#071019;
+    }
+    .btn:hover{transform:translateY(-1px)}
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      border:1px solid var(--line);
+      border-radius:22px;
+      box-shadow: var(--shadow);
+      padding:18px;
+    }
+    .pill{
+      display:inline-flex;gap:8px;align-items:center;
+      padding:6px 10px;border:1px solid var(--line);
+      border-radius:999px;background:rgba(255,255,255,.05);
+      color:var(--muted);font-size:13px;margin-bottom:14px
+    }
+    .grid3{display:grid;grid-template-columns:repeat(3, 1fr);gap:14px}
+    h2{margin:0 0 10px;font-size:26px}
+    h3{margin:0 0 6px;font-size:18px}
+    p{margin:0}
+    .muted{color:var(--muted)}
+    .section{padding:34px 0}
+    .divider{height:1px;background:var(--line);margin:10px 0 0}
+    .list{display:grid;gap:10px;margin-top:10px}
+    .list-item{
+      display:flex;gap:10px;align-items:flex-start;
+      padding:12px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.04)
+    }
+    .dot{width:10px;height:10px;border-radius:50%;margin-top:6px;background:var(--accent)}
+    .footer{padding:28px 0 60px;color:var(--muted);font-size:14px}
+    .small{font-size:13px}
+    .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    iframe{width:100%;border:0;border-radius:18px;min-height:320px;background:#0a0a0a}
+    @media (max-width: 880px){
+      .hero-grid{grid-template-columns:1fr}
+      .grid3{grid-template-columns:1fr}
+      .two{grid-template-columns:1fr}
+      .links{display:none}
+    }
+  </style>
+</head>
+
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#top" aria-label="Rock City Church Dearborn Home">
+        <span class="logo" aria-hidden="true"></span>
+        <div>
+          <strong>ROCK CITY CHURCH</strong><br>
+          <span class="small muted">Dearborn • at St. James UCC</span>
+        </div>
+      </a>
+      <nav class="links" aria-label="Primary">
+        <a href="#visit">Plan a Visit</a>
+        <a href="#about">About</a>
+        <a href="#connect">Connect</a>
+        <a href="#watch">Watch Live</a>
+        <a href="#give">Give</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="wrap">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <div class="pill">🔥 Fresh Fire • Fresh Faith • New Beginnings</div>
+          <h1 class="headline">A church relaunch built on Jesus — and built for people.</h1>
+          <p class="sub">
+            Welcome to <strong>Rock City Church Dearborn</strong>. We’re relaunching at <strong>St. James UCC</strong>
+            to build strong disciples, transform families, and impact our surrounding cities with the life-changing power of Jesus Christ.
+          </p>
+
+          <div class="cta-row">
+            <a class="btn primary" href="#visit">Plan Your Visit</a>
+            <a class="btn" href="#watch">Watch Online</a>
+            <a class="btn" href="#connect">Get Connected</a>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="list" style="margin-top:14px">
+            <div class="list-item">
+              <span class="dot"></span>
+              <div>
+                <strong>Sunday Worship</strong><br>
+                <span class="muted">Sundays at <strong>10:00 AM</strong></span>
+              </div>
+            </div>
+            <div class="list-item">
+              <span class="dot"></span>
+              <div>
+                <strong>Location</strong><br>
+                <span class="muted">4920 Greenfield Rd, Dearborn, MI</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- QUICK INFO CARD -->
+        <aside class="card" aria-label="Quick Info">
+          <h2>Quick Info</h2>
+          <div class="list">
+            <div class="list-item">
+              <span class="dot" style="background:var(--accent2)"></span>
+              <div>
+                <strong>Pastor</strong><br>
+                <span class="muted">Pastor RevRob</span>
+              </div>
+            </div>
+            <div class="list-item">
+              <span class="dot"></span>
+              <div>
+                <strong>What to Expect</strong><br>
+                <span class="muted">Spirit-filled worship • Biblical teaching • Real community</span>
+              </div>
+            </div>
+            <div class="list-item">
+              <span class="dot" style="background:var(--accent2)"></span>
+              <div>
+                <strong>Bring the Family</strong><br>
+                <span class="muted">Warm welcome, friendly atmosphere, and room to grow</span>
+              </div>
+            </div>
+          </div>
+          <p class="muted small" style="margin-top:14px">
+            Want this page to match your flyers? I can swap in your logo, exact colors, and add event graphics.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PLAN A VISIT -->
+    <section id="visit" class="section">
+      <div class="card">
+        <h2>Plan a Visit</h2>
+        <div class="grid3" style="margin-top:12px">
+          <div class="list-item">
+            <span class="dot"></span>
+            <div>
+              <h3>Service Time</h3>
+              <p class="muted">Sundays • 10:00 AM</p>
+            </div>
+          </div>
+          <div class="list-item">
+            <span class="dot" style="background:var(--accent2)"></span>
+            <div>
+              <h3>Address</h3>
+              <p class="muted">4920 Greenfield Rd, Dearborn, MI</p>
+            </div>
+          </div>
+          <div class="list-item">
+            <span class="dot"></span>
+            <div>
+              <h3>Parking</h3>
+              <p class="muted">On-site/nearby parking available</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="two" style="margin-top:14px">
+          <div class="list-item">
+            <span class="dot" style="background:var(--accent2)"></span>
+            <div>
+              <h3>First-time Guest?</h3>
+              <p class="muted">We’ll greet you, help you find a seat, and make you feel at home.</p>
+            </div>
+          </div>
+          <div class="list-item">
+            <span class="dot"></span>
+            <div>
+              <h3>What to Wear</h3>
+              <p class="muted">Come as you are — casual or dressed up. You’re welcome here.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="two">
+        <div class="card">
+          <h2>About Rock City</h2>
+          <p class="muted">
+            Rock City Church exists to build strong disciples, transform families, and impact our surrounding cities
+            with the life-changing power of Jesus Christ. We are committed to creating a spiritual home where people
+            can encounter God, grow in faith, and live out their purpose.
+          </p>
+          <div class="divider"></div>
+          <p class="muted" style="margin-top:12px">
+            <strong>Our Foundation:</strong> “On this rock I will build my church…” (Matthew 16:18)
+          </p>
+        </div>
+
+        <div class="card">
+          <h2>Our Vision</h2>
+          <p class="muted">
+            To become a vibrant, Spirit-filled church that raises strong believers who stand firm like a rock,
+            influence society for Christ, and expand God’s Kingdom through love, service, and evangelism.
+          </p>
+          <div class="divider"></div>
+          <div class="list" style="margin-top:12px">
+            <div class="list-item">
+              <span class="dot"></span>
+              <div><strong>Christ-Centered Worship</strong><br><span class="muted">Jesus is the foundation of everything we do.</span></div>
+            </div>
+            <div class="list-item">
+              <span class="dot" style="background:var(--accent2)"></span>
+              <div><strong>Authentic Community</strong><br><span class="muted">We grow together with real faith and real support.</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONNECT -->
+    <section id="connect" class="section">
+      <div class="card">
+        <h2>Connect</h2>
+        <p class="muted">Ready to take your next step? Join a service, serve on a team, or request prayer.</p>
+
+        <div class="grid3" style="margin-top:12px">
+          <div class="list-item">
+            <span class="dot"></span>
+            <div>
+              <h3>New Here</h3>
+              <p class="muted">Get a welcome message and updates.</p>
+              <p class="small muted">Email: <a href="mailto:info@rockcitydearborn.org">info@rockcitydearborn.org</a></p>
+            </div>
+          </div>
+          <div class="list-item">
+            <span class="dot" style="background:var(--accent2)"></span>
+            <div>
+              <h3>Prayer Request</h3>
+              <p class="muted">We’ll pray with you and for you.</p>
+              <p class="small muted">Email: <a href="mailto:prayer@rockcitydearborn.org">prayer@rockcitydearborn.org</a></p>
+            </div>
+          </div>
+          <div class="list-item">
+            <span class="dot"></span>
+            <div>
+              <h3>Serve</h3>
+              <p class="muted">Join a team and make a difference.</p>
+              <p class="small muted">Email: <a href="mailto:serve@rockcitydearborn.org">serve@rockcitydearborn.org</a></p>
+            </div>
+          </div>
+        </div>
+
+        <p class="small muted" style="margin-top:12px">
+          (If you want, tell me your real church email + social links and I’ll replace the placeholders.)
+        </p>
+      </div>
+    </section>
+
+    <!-- WATCH -->
+    <section id="watch" class="section">
+      <div class="two">
+        <div class="card">
+          <h2>Watch Online</h2>
+          <p class="muted">Join us on Facebook Live, TikTok Live, and ZoomCast.</p>
+          <div class="divider"></div>
+          <div class="cta-row" style="margin-top:12px">
+            <a class="btn primary" href="#" onclick="alert('Add your Facebook Live link here!'); return false;">Facebook Live</a>
+            <a class="btn" href="#" onclick="alert('Add your TikTok link here!'); return false;">TikTok</a>
+            <a class="btn" href="#" onclick="alert('Add your ZoomCast link here!'); return false;">ZoomCast</a>
+          </div>
+          <p class="small muted" style="margin-top:12px">
+            Send your exact streaming links and I’ll plug them in so the buttons work.
+          </p>
+        </div>
+
+        <div class="card">
+          <h2>Find Us</h2>
+          <p class="muted">Use the map below for directions.</p>
+          <div class="divider"></div>
+          <div style="margin-top:12px">
+            <!-- Map Embed: Replace with your exact Google Maps embed if you prefer -->
+            <iframe
+              title="Map to Rock City Church Dearborn"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=4920%20Greenfield%20Rd,%20Dearborn,%20MI&output=embed">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GIVE -->
+    <section id="give" class="section">
+      <div class="card">
+        <h2>Give</h2>
+        <p class="muted">
+          Your generosity helps us reach more people, serve families, and strengthen our city.
+        </p>
+        <div class="divider"></div>
+        <div class="cta-row" style="margin-top:12px">
+          <a class="btn primary" href="#" onclick="alert('Add your giving link (Cash App, Givelify, Tithe.ly, etc.) here.'); return false;">Give Online</a>
+          <a class="btn" href="#contact">Need Help Giving?</a>
+        </div>
+        <p class="small muted" style="margin-top:12px">
+          Tell me what you use (Cash App / Givelify / Tithe.ly / Zelle) and your handle, and I’ll add it cleanly.
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="card">
+        <h2>Contact</h2>
+        <p class="muted">We’d love to hear from you.</p>
+
+        <div class="two" style="margin-top:12px">
+          <div class="list-item">
+            <span class="dot"></span>
+            <div>
+              <h3>Address</h3>
+              <p class="muted">4920 Greenfield Rd, Dearborn, MI</p>
+            </div>
+          </div>
+          <div class="list-item">
+            <span class="dot" style="background:var(--accent2)"></span>
+            <div>
+              <h3>Email / Phone</h3>
+              <p class="muted">Email: <a href="mailto:info@rockcitydearborn.org">info@rockcitydearborn.org</a></p>
+              <p class="muted">Phone: <a href="tel:+13135551234">(313) 555-1234</a></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+        <p class="small muted" style="margin-top:12px">
+          © <span id="year"></span> Rock City Church Dearborn. All rights reserved.
+        </p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="divider"></div>
+      <p style="margin-top:14px">
+        Built for Rock City Church Dearborn • <span class="muted">“Principles remain the same — process transformed.”</span>
+      </p>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
